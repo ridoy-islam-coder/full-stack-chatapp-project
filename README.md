@@ -1,2 +1,2 @@
 # full-stack-chatapp-project
-Co-authored pair programming note.
+Co-authored pair programming note.hr
